@@ -1,0 +1,15 @@
+# Compiled class files
+*.class
+
+# Output & Build directories
+out/
+target/
+bin/
+build/
+
+# IDE & OS files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
