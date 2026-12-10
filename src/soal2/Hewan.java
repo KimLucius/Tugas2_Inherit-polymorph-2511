@@ -1,19 +1,17 @@
 package soal2;
 
-public class Hewan {
-    protected String nama;
-
-    public Hewan(String nama) {
-        this.nama = nama;
-        System.out.println("Hewan dibuat: " + nama);
+public class Kucing extends Hewan {
+    public Kucing(String nama) {
+        super(nama);
+        System.out.println("Kucing dibuat");
     }
 
+    @Override
     public void suara() {
-        System.out.println("...");
+        System.out.println("meong");
     }
 
-    public void makan() {
-        System.out.println(nama + " makan");
-        suara();
+    public void panjat() {
+        System.out.println(nama + " memanjat");
     }
 }
